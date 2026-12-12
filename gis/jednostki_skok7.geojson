@@ -1,0 +1,208 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.993611,
+     52.294444
+    ]
+   },
+   "properties": {
+    "klucz": "Żerań",
+    "nazwa_komunikat": "Elektrociepłownia Żerań",
+    "status": "ubytek nieplanowy 488 MW (noc 8/9.12)",
+    "data": "2026-12-09",
+    "zrodlo_info": "Globenergia 9.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q1786249",
+    "wd_nazwa": "Elektrociepłownia Żerań",
+    "wd_moc": 350.0,
+    "ubytek_mw": 488,
+    "wd_jedn": "megawatt",
+    "osm_id": "way/25898809",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrociepłownia Żerań",
+    "osm_moc": "795 MW",
+    "odl_wd_osm_km": 0.11,
+    "qa_flagi": "Q8 moc WD 350 vs OSM 795 MW (+127%); Q6 ubytek 488 MW > moc Wikidata 350 MW"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.089444,
+     52.189722
+    ]
+   },
+   "properties": {
+    "klucz": "Siekierki",
+    "nazwa_komunikat": "Elektrociepłownia Siekierki",
+    "status": "ubytek nieplanowy",
+    "data": "2026-12-09",
+    "zrodlo_info": "Globenergia 9.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q1786207",
+    "wd_nazwa": "Elektrociepłownia Siekierki",
+    "wd_moc": 622.0,
+    "ubytek_mw": null,
+    "wd_jedn": "megawatt",
+    "osm_id": "way/7991621",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrociepłownia Siekierki",
+    "osm_moc": "622 MW",
+    "odl_wd_osm_km": 0.25,
+    "qa_flagi": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8839,
+     50.7514
+    ]
+   },
+   "properties": {
+    "klucz": "Opole",
+    "nazwa_komunikat": "Elektrownia Opole",
+    "status": "ubytek nieplanowy",
+    "data": "2026-12-09",
+    "zrodlo_info": "Globenergia 9.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q9252500",
+    "wd_nazwa": "Elektrownia Opole",
+    "wd_moc": 3280.0,
+    "ubytek_mw": null,
+    "wd_jedn": "megawatt",
+    "osm_id": "way/44961415",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrownia Opole",
+    "osm_moc": "3292 MW",
+    "odl_wd_osm_km": 0.08,
+    "qa_flagi": "Q2 2 kandydatow w OSM"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.32684,
+     51.26626
+    ]
+   },
+   "properties": {
+    "klucz": "Bełchatów",
+    "nazwa_komunikat": "Elektrownia Bełchatów",
+    "status": "postoj planowy (bloki 7 i 14 - 3.12)",
+    "data": "2026-12-03/09",
+    "zrodlo_info": "Globenergia 3.12 i 9.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q1546242",
+    "wd_nazwa": "Elektrownia Bełchatów",
+    "wd_moc": 5420.0,
+    "ubytek_mw": null,
+    "wd_jedn": "megawatt",
+    "osm_id": "way/592157961",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrownia Bełchatów",
+    "osm_moc": "5472 MW",
+    "odl_wd_osm_km": 0.08,
+    "qa_flagi": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.464444444,
+     51.665277777
+    ]
+   },
+   "properties": {
+    "klucz": "Kozienice",
+    "nazwa_komunikat": "Elektrownia Kozienice",
+    "status": "postoj planowy",
+    "data": "2026-12-09",
+    "zrodlo_info": "Globenergia 9.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q1786153",
+    "wd_nazwa": "Elektrownia Kozienice",
+    "wd_moc": 4016.0,
+    "ubytek_mw": null,
+    "wd_jedn": "megawatt",
+    "osm_id": "way/386883572",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrownia Kozienice",
+    "osm_moc": "4016 MW",
+    "odl_wd_osm_km": 0.23,
+    "qa_flagi": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1444,
+     50.3492
+    ]
+   },
+   "properties": {
+    "klucz": "Łagisza",
+    "nazwa_komunikat": "Elektrownia Łagisza",
+    "status": "postoj planowy",
+    "data": "2026-12-09",
+    "zrodlo_info": "Globenergia 9.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q8080403",
+    "wd_nazwa": "Elektrownia Łagisza",
+    "wd_moc": 1060.0,
+    "ubytek_mw": null,
+    "wd_jedn": "megawatt",
+    "osm_id": "way/40157613",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrownia Łagisza",
+    "osm_moc": "460 MW",
+    "odl_wd_osm_km": 0.06,
+    "qa_flagi": "Q8 moc WD 1060 vs OSM 460 MW (-57%)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.912056,
+     50.94725
+    ]
+   },
+   "properties": {
+    "klucz": "Turów",
+    "nazwa_komunikat": "Elektrownia Turów",
+    "status": "remonty biezace bloki 2 i 3, ograniczenie mocy",
+    "data": "2026-12-03",
+    "zrodlo_info": "Globenergia 3.12.2026",
+    "wsp_zrodlo": "Wikidata",
+    "wd_qid": "Q1418949",
+    "wd_nazwa": "Elektrownia Turów",
+    "wd_moc": 1984.0,
+    "ubytek_mw": null,
+    "wd_jedn": "megawatt",
+    "osm_id": "relation/13268627",
+    "osm_klasa": "landuse/industrial",
+    "osm_nazwa": "Elektrownia Turów",
+    "osm_moc": "1994.8 MW",
+    "odl_wd_osm_km": 0.18,
+    "qa_flagi": ""
+   }
+  }
+ ]
+}
